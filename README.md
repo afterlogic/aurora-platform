@@ -9,7 +9,7 @@ During installation process you will need:
 * [Composer](https://getcomposer.org/download/)
 * [Node.js + NPM](https://nodejs.org/en/)
     
-    **Note!** Version of npm above 3 is required
+    **Note!** npm 7.0 or later is required
 
 1. Clone of Aurora Platform into your installation root directory
 `git clone https://github.com/afterlogic/aurora-platform.git INSTALL_DIR_NAME`
@@ -26,7 +26,7 @@ During installation process you will need:
 4. Next, you need to build static files for the current module set.
       First of all, install all npm dependencies via
       ```bash
-      npm install
+      npm install --include=dev
       ```
       then install the dependencies required for adminpanel to work 
       ```bash

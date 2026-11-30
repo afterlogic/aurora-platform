@@ -19,9 +19,9 @@
     "styles:watch": "node -e \"require('./modules/CoreWebclient/gulp-tasks/styles.js').default.watch()\"",
     "test:e2e:tui": "node modules/CoreWebclient/test/e2e/scripts/e2e-tui.js"
   },
-  "dependencies": {
-    "corewebclient": "file:./modules/CoreWebclient"
-  }
+  "workspaces": [
+    "modules/CoreWebclient"
+  ]
 }
 
 
