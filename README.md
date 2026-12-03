@@ -2,6 +2,17 @@
 
 Aurora Platform is an open-source solution for creation collaboration web apps, such as your own cloud storage, webmail client, calendar, hepdesk application or all at once. The application can be accessed from web browser or by standalone clients. For example, File Storage can be accessed using native clients for Windows, iOS and Android operating systems. You can use even third-party WebDAV clients.
 
+## Product repositories
+
+These products are built on Aurora Platform. When preparing a release, update `CHANGELOG.txt` in each affected product repository with the changes that apply to that product.
+
+- [Aurora Corporate](https://github.com/afterlogic/aurora-corporate-8)
+- [Aurora Corporate MTA](https://github.com/afterlogic/aurora-corporate-mta-8)
+- [Aurora Files](https://github.com/afterlogic/aurora-files)
+- [WebMail Pro](https://github.com/afterlogic/webmail-pro-8)
+- [WebMail Pro MTA](https://github.com/afterlogic/webmail-pro-mta-8)
+- [WebMail Lite](https://github.com/afterlogic/webmail-lite-8)
+
 ## Installation instructions
 
 During installation process you will need:
